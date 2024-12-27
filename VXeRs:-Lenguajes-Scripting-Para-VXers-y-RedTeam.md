@@ -1,4 +1,12 @@
-<!-- TOC start (generated with https://github.com/derlin/bitdowntoc) -->
+
+![JennyLab Logo](https://github.com/JennyLab/JennyWiki/blob/main/jennylogo.png?raw=1)
+
+
+
+<details>
+  <summary>Indice</summary>
+
+<!-- TOC start -->
 
 - [3. Introducción](#3-introducción)
    * [3.1. ¿Qué es VBA?](#31-qué-es-vba)
@@ -33,8 +41,11 @@
 <!-- TOC end -->
 
 <!-- TOC --><a name="3-introducción"></a>
-## 3. Introducción
 
+</details>
+
+
+## 3. Introducción
 En este documento, exploraremos cómo utilizar VBA (Visual Basic for Applications) y VBScript para automatizar tareas y manipular documentos de Word. Estos lenguajes de scripting son herramientas poderosas para desarrolladores y profesionales de TI que buscan automatizar procesos repetitivos y mejorar la eficiencia en el manejo de documentos.
 
 <!-- TOC --><a name="31-qué-es-vba"></a>
