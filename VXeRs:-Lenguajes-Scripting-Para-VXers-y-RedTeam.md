@@ -242,6 +242,8 @@ End Sub
 
 <!-- TOC --><a name="319-llamada-a-ntdlldll"></a>
 ### 3.1.9 Llamada a ntdll.dll
+***NOTA IMPORTANTE: ESTO HAY PROTECCIONES QUE LO LIMITAN, ESTO SE DA EN UN CONTEXTO CONCRETO QUE POSIBLE LA EJECUCIÓN DE ESTOS PASOS, CÓMO VEREMOS MÁS ADELANTE SE HABLARÁ DEL***
+
 ```vb
 Declare PtrSafe Function LoadLibrary Lib "kernel32" Alias "LoadLibraryA" (ByVal lpFileName As String) As Long
 Declare PtrSafe Function GetProcAddress Lib "kernel32" (ByVal hModule As Long, ByVal lpProcName As String) As Long
