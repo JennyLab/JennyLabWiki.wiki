@@ -1,9 +1,6 @@
 
 ![JennyLab Logo](https://github.com/JennyLab/JennyWiki/blob/main/jennylogo.png?raw=1)
 
-
-# VXeRS
-
 # 1. Introducción
 <p align="justify">
 En este documento, exploraremos cómo utilizar VBA (Visual Basic for Applications) y VBScript para automatizar tareas y manipular documentos de Word. Estos lenguajes de scripting son herramientas poderosas para desarrolladores y profesionales de TI que buscan automatizar procesos repetitivos y mejorar la eficiencia en el manejo de documentos.
