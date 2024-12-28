@@ -523,6 +523,7 @@ CreateObject("Shell.Application") 'Crea una instancia para acceder a operaciones
 ```
 
 **Más ejemplos de uso:**
+
 💡**NOTA:** Creo que es importante decir que estas llamadas puedes hacerlas con PowerShell. Incluso interacturar para trabajar con VBScript o VBA y PowerShell o .NET. 
 
 ℹ️ **NOTA:** Por ahora no se ha agregado el documento "Lenguaje PowerShell para VXerS o RedTeam". En el caso de finalmente no ser añadido, Está información será parte de este documento.
