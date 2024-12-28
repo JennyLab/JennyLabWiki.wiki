@@ -46,12 +46,12 @@
 
 
 # 1. Introducción
-<p style="text-align: justify;">
+<p align="justify">
 En este documento, exploraremos cómo utilizar VBA (Visual Basic for Applications) y VBScript para automatizar tareas y manipular documentos de Word. Estos lenguajes de scripting son herramientas poderosas para desarrolladores y profesionales de TI que buscan automatizar procesos repetitivos y mejorar la eficiencia en el manejo de documentos.
 </p>
 <!-- TOC --><a name="31-qué-es-vba"></a>
 ## 1.1. ¿Qué es VBA?
-<p style="text-align: justify;">
+<p align="justify">
 VBA es un lenguaje de programación que se utiliza para automatizar tareas en aplicaciones de Microsoft Office, como Word, Excel y Access. Permite a los usuarios escribir scripts y macros para realizar tareas complejas de manera rápida y eficiente.
 </p>
 
@@ -79,7 +79,7 @@ El documento se organiza en secciones que abordan diversos aspectos del uso de V
 
 <!-- TOC --><a name="35-audiencia"></a>
 ## 1.5. Audiencia
-<p style="text-align: justify;">
+<p align="justify">
 La audiencia principal de este documento son los expertos en RedTeam, desarrolladores, profesionales de TI y entusiastas de la tecnología interesados en aprender a utilizar VBA y VBScript para automatizar tareas y manipular documentos de Word. No se requiere experiencia previa en programación, pero si es recomiendable tener previamente. Conocimientos básicos de scripting y programación. 
 </p> 
 
@@ -90,7 +90,7 @@ Es necesario contar con un entorno de desarrollo compatible con VBA y VBScript, 
 
 <!-- TOC --><a name="2-vba"></a>
 # 2. VBA
-<p style="text-align: justify;">
+<p align="justify">
 VBA o Visual Basic for Applications es un lenguaje de programación desarrollado por Microsoft, ampliamente utilizado para la automatización de tareas dentro del ecosistema de aplicaciones de Microsoft Office. Diseñado para integrarse de manera nativa con programas como Word, Excel, PowerPoint y Outlook, VBA permite a los usuarios extender las capacidades de estas herramientas mediante scripts personalizados que interactúan con sus objetos, métodos y propiedades. Su utilidad no solo se limita a la automatización administrativa, sino que también se destaca en evaluaciones de seguridad y pruebas de penetración gracias a su flexibilidad y acceso profundo a las funciones del sistema.
 
 VBA permite interactuar con objetos COM (Component Object Model) y con el sistema operativo de Windows, facilitando tareas como la manipulación de documentos de Word y hojas de cálculo en Excel, el envío automatizado de correos electrónicos desde Outlook, y la creación de presentaciones en PowerPoint. Además, ofrece capacidades avanzadas para interactuar con APIs del sistema operativo, realizar consultas WMI (Windows Management Instrumentation) y ejecutar funciones de bibliotecas DLL externas, lo que lo convierte en una herramienta poderosa para evaluaciones de seguridad en entornos corporativos.
@@ -425,7 +425,7 @@ Estos métodos permiten la ejecución de scripts o comandos de otros lenguajes d
 
 <!-- TOC --><a name="4-vbs-vbscript-visual-basic-script"></a>
 ## 3. VBS / VBScript / Visual Basic Script
-<p style="text-align: justify;">
+<p align="justify">
 VBScript o Visual Basic Script. Es un lenguaje de scripting ligero, desarrollado por Microsoft. Diseñado para automatizar tareas dentro del ecosistema de Windows. Su estrecha integración con el sistema operativo y aplicaciones como Microsoft Office lo convierten en una herramienta interesante para automatización, interacción con aplicaciones y, en algunos casos, evaluaciones de seguridad y pruebas de penetración.
 
 VBScript permite interactuar con componentes del sistema operativo y aplicaciones a través de objetos COM (Component Object Model). Por ejemplo, puedes utilizarlo para automatizar tareas en documentos de Word o Excel, enviar correos electrónicos a través de Outlook, o realizar operaciones avanzadas como escaneo de directorios, lectura de registros y manipulación de archivos. Esto lo hace atractivo para escenarios de Red Team y Pentesting, donde su capacidad para interactuar con recursos del sistema puede ser aprovechada para evaluar configuraciones de seguridad o realizar simulaciones de actividades maliciosas.
@@ -440,7 +440,7 @@ Algunos conceptos fundamentales de VBScript incluyen el uso de declaraciones exp
 
 <!-- TOC --><a name="48-inyectando-texto-e-imagen-en-un-documento-abierto"></a>
 ### 3.1. Inyectando texto e imagen en un documento abierto
-<p style="text-align: justify;">
+<p align="justify">
 Esta técnica es una estrategia efectiva y versátil en el desarrollo de operaciones Red Team. La capacidad de inyectar contenido en un documento de Word abierto utilizando VBScript ofrece múltiples aplicaciones, desde personalizar documentos o plantillas con contenido dinámico hasta objetivos más avanzados relacionados con pruebas de seguridad y simulaciones de ataques. Al igual que con VBA, VBScript puede interactuar directamente con un objeto de Word para modificar su contenido. Este enfoque permite inyectar texto, imágenes u otros elementos dinámicos en tiempo de ejecución, proporcionando una poderosa herramienta para tareas automatizadas.
 
 Una de las ventajas clave de esta técnica es la capacidad de generar documentos dinámicos adaptados a necesidades específicas. Por ejemplo, en un contexto legítimo, se puede automatizar la creación de informes personalizados, cartas con datos de clientes o cualquier tipo de documento empresarial que necesite ser generado en masa. Sin embargo, desde una perspectiva de pruebas de seguridad, esta misma capacidad puede explotarse para crear documentos maliciosos diseñados para engañar a usuarios o sistemas de análisis. Un ejemplo práctico es la gestión de plantillas personalizadas que contienen contenido dinámico, lo que permite generar documentos aparentemente auténticos pero diseñados para evadir controles de seguridad o ejecutar cargas útiles.
@@ -566,7 +566,7 @@ CreateObject("{13709620-C279-11CE-A49E-444553540000}") 'Crea una instancia para 
 <!-- TOC --><a name="282-consideraciones"></a>
 #### 3.1.2. Consideraciones
 Ambos métodos requieren que el archivo de Word esté abierto previamente o se abra desde el script.
-<p style="text-align: justify;">
+<p align="justify">
 El uso de VBScript o VBA depende de tus preferencias, pero VBA es generalmente más potente ya que ofrece una integración más fluida con las aplicaciones de Microsoft.
 En el caso de VBScript, si deseas modificar documentos de forma automatizada en una máquina sin interacción del usuario, necesitarás asegurarte de que Word esté instalado y configurado correctamente en el equipo.
 Si lo que deseas es inyectar contenido de manera externa en un documento sin abrirlo (por ejemplo, desde otro archivo o aplicación), esto también sería posible, pero dependería de las bibliotecas de interop o las interfaces COM para interactuar con el documento sin que esté abierto en Word.
@@ -908,7 +908,7 @@ Estos métodos permiten la ejecución de scripts o comandos de otros lenguajes d
 
 
 ## 4. VBS / VBScript / Visual Basic Script
-<p style="text-align: justify;">
+<p align="justify">
 VBScript o Visual Basic Script. Es un lenguaje de scripting ligero, desarrollado por Microsoft. Diseñado para automatizar tareas dentro del ecosistema de Windows. Su estrecha integración con el sistema operativo y aplicaciones como Microsoft Office lo convierten en una herramienta interesante para automatización, interacción con aplicaciones y, en algunos casos, evaluaciones de seguridad y pruebas de penetración.
 
 VBScript permite interactuar con componentes del sistema operativo y aplicaciones a través de objetos COM (Component Object Model). Por ejemplo, puedes utilizarlo para automatizar tareas en documentos de Word o Excel, enviar correos electrónicos a través de Outlook, o realizar operaciones avanzadas como escaneo de directorios, lectura de registros y manipulación de archivos. Esto lo hace atractivo para escenarios de Red Team y Pentesting, donde su capacidad para interactuar con recursos del sistema puede ser aprovechada para evaluar configuraciones de seguridad o realizar simulaciones de actividades maliciosas.
@@ -924,7 +924,7 @@ Algunos conceptos fundamentales de VBScript incluyen el uso de declaraciones exp
 
 
 ### 4.8. Inyectando texto e imagen en un documento abierto
-<p style="text-align: justify;">
+<p align="justify">
 Esta técnica es una estrategia efectiva y versátil en el desarrollo de operaciones Red Team. La capacidad de inyectar contenido en un documento de Word abierto utilizando VBScript ofrece múltiples aplicaciones, desde personalizar documentos o plantillas con contenido dinámico hasta objetivos más avanzados relacionados con pruebas de seguridad y simulaciones de ataques. Al igual que con VBA, VBScript puede interactuar directamente con un objeto de Word para modificar su contenido. Este enfoque permite inyectar texto, imágenes u otros elementos dinámicos en tiempo de ejecución, proporcionando una poderosa herramienta para tareas automatizadas.
 
 Una de las ventajas clave de esta técnica es la capacidad de generar documentos dinámicos adaptados a necesidades específicas. Por ejemplo, en un contexto legítimo, se puede automatizar la creación de informes personalizados, cartas con datos de clientes o cualquier tipo de documento empresarial que necesite ser generado en masa. Sin embargo, desde una perspectiva de pruebas de seguridad, esta misma capacidad puede explotarse para crear documentos maliciosos diseñados para engañar a usuarios o sistemas de análisis. Un ejemplo práctico es la gestión de plantillas personalizadas que contienen contenido dinámico, lo que permite generar documentos aparentemente auténticos pero diseñados para evadir controles de seguridad o ejecutar cargas útiles.
@@ -1005,7 +1005,7 @@ En el siguiente código se muestra el ejemplo princiapl en el qeu se basará tod
 ```
 
 #### 2.8.2. Consideraciones
-<p style="text-align: justify;">
+<p align="justify">
 Ambos métodos requieren que el archivo de Word esté abierto previamente o se abra desde el script.
 
 El uso de VBScript o VBA depende de tus preferencias, pero VBA es generalmente más potente ya que ofrece una integración más fluida con las aplicaciones de Microsoft.
