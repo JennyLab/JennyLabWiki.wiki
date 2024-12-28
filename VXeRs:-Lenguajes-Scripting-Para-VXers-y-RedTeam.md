@@ -536,3 +536,26 @@ Si lo que deseas es inyectar contenido de manera externa en un documento sin abr
 Este tipo de integración es bastante útil cuando trabajas con plantillas o procesos automatizados donde las partes del documento pueden cambiar dinámicamente, como en informes o generadores de documentos personalizados.
 </p>
 
+## 3.2. Usos en Red Team y Pentesting
+En el contexto de pruebas de seguridad, este tipo de scripts puede ser utilizado para generar documentos señuelo que contienen cargas útiles maliciosas o para evaluar la capacidad de los sistemas de detección en identificar modificaciones sospechosas en documentos legítimos. La integración de contenido dinámico aumenta la credibilidad de estos documentos, lo que los hace más efectivos en simulaciones de ataques de ingeniería social o pruebas de phishing.
+
+Este enfoque combina automatización y personalización, aprovechando el modelo de objetos de Word para crear documentos que satisfacen necesidades específicas, ya sea en tareas administrativas o en evaluaciones de seguridad. La facilidad con la que se puede modificar el contenido del documento mediante VBScript lo convierte en una herramienta potente y versátil, con aplicaciones prácticas en una variedad de entornos.
+
+A continuación se presentan algunos ejemplos de cómo se puede utilizar VBScript para interactuar con documentos de Word
+
+En el siguiente código se muestra el ejemplo princiapl en el qeu se basará toda la inyeciión de contenido en un documento de Word abierto.
+
+```vb
+    CreateObject("Word.Application") 'Crea una instancia de la aplicación Word en el entorno de VBScript.
+```
+
+* **Abrir el documento:** El documento de Word se abre con Documents.Open y se asigna a una variable para su manipulación.
+```vb
+    Set doc = objWord.Documents.Open("C:\ruta\al\documento.docx")
+```
+
+* **Buscar y reemplazar:** Similar al ejemplo de VBA, se usa el objeto Find para buscar marcas específicas en el documento y luego insertar texto o imágenes.
+* **Insertar texto:** Se utiliza el método InsertAfter para agregar texto al final del documento.
+```vb
+    doc.Content.InsertAfter "Hello kitty!! al final del documento."
+```
