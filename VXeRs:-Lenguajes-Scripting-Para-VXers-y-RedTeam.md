@@ -8,11 +8,23 @@
 <p align="justify">
 En este documento, exploraremos cómo utilizar VBA (Visual Basic for Applications) y VBScript para automatizar tareas y manipular documentos de Word. Estos lenguajes de scripting son herramientas poderosas para desarrolladores y profesionales de TI que buscan automatizar procesos repetitivos y mejorar la eficiencia en el manejo de documentos.
 </p>
-<!-- TOC --><a name="31-qué-es-vba"></a>
+
+
+
 ## 1.1. ¿Qué es VBA?
 <p align="justify">
-VBA es un lenguaje de programación que se utiliza para automatizar tareas en aplicaciones de Microsoft Office, como Word, Excel y Access. Permite a los usuarios escribir scripts y macros para realizar tareas complejas de manera rápida y eficiente.
+VBA o Visual Basic for Applications es un lenguaje de programación desarrollado por Microsoft, ampliamente utilizado para la automatización de tareas dentro del ecosistema de aplicaciones de Microsoft Office. Diseñado para integrarse de manera nativa con programas como Word, Excel, PowerPoint y Outlook, VBA permite a los usuarios extender las capacidades de estas herramientas mediante scripts personalizados que interactúan con sus objetos, métodos y propiedades. Su utilidad no solo se limita a la automatización administrativa, sino que también se destaca en evaluaciones de seguridad y pruebas de penetración gracias a su flexibilidad y acceso profundo a las funciones del sistema.
+
+VBA permite interactuar con objetos COM (Component Object Model) y con el sistema operativo de Windows, facilitando tareas como la manipulación de documentos de Word y hojas de cálculo en Excel, el envío automatizado de correos electrónicos desde Outlook, y la creación de presentaciones en PowerPoint. Además, ofrece capacidades avanzadas para interactuar con APIs del sistema operativo, realizar consultas WMI (Windows Management Instrumentation) y ejecutar funciones de bibliotecas DLL externas, lo que lo convierte en una herramienta poderosa para evaluaciones de seguridad en entornos corporativos.
+
+Un ejemplo típico de su uso es la creación de macros en Excel para procesar grandes volúmenes de datos de forma automatizada. Sin embargo, al igual que con VBScript, esta capacidad ha sido explotada por actores malintencionados para insertar código que ejecuta acciones maliciosas, como la descarga de payloads o el acceso a datos sensibles. Debido a esto, el conocimiento de VBA no solo es valioso para la automatización de tareas legítimas, sino también para identificar y mitigar posibles vectores de ataque en el contexto de la seguridad informática.
+
+A pesar de los riesgos, VBA sigue siendo una herramienta relevante en entornos empresariales, especialmente en sistemas heredados donde la automatización personalizada sigue siendo crítica. Su capacidad para trabajar con bibliotecas externas y ejecutar código dinámico lo hace atractivo para simulaciones avanzadas de actividades maliciosas en escenarios de Red Team y Pentesting.
+
+Algunos conceptos fundamentales de VBA incluyen el uso de variables explícitas mediante Dim, el manejo de bucles (For, While) y estructuras condicionales (If...Then...Else), así como la manipulación avanzada de objetos y eventos. Además, VBA permite realizar llamadas a funciones de bibliotecas externas mediante declaraciones como Declare y PtrSafe. Esto lo convierte en una herramienta indispensable para administradores de sistemas, analistas de seguridad y equipos de Red Team que necesitan automatizar procesos, evaluar configuraciones de seguridad y simular ataques en entornos Windows.
 </p>
+
+
 
 <!-- TOC --><a name="32-qué-es-vbscript"></a>
 ## 1.2. ¿Qué es VBScript?
