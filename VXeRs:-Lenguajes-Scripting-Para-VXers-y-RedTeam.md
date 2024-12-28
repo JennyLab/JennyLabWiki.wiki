@@ -3,47 +3,6 @@
 
 
 
-<details>
-  <summary>Indice</summary>
-
-<!-- TOC start -->
-
-- [1. Introducción](#3-introducción)
-   * [1.1. ¿Qué es VBA?](#31-qué-es-vba)
-   * [1.2. ¿Qué es VBScript?](#32-qué-es-vbscript)
-   * [1.3. Objetivos del documento](#33-objetivos-del-documento)
-   * [1.4. Estructura del documento](#34-estructura-del-documento)
-   * [1.5. Audiencia](#35-audiencia)
-   * [1.6. Requisitos previos](#36-requisitos-previos)
-- [2. VBA](#2-vba)
-   * [2.2. Uso de VBA cómo lenguaje script para documentos](#22-uso-de-vba-cómo-lenguaje-script-para-documentos)
-      + [2.1.1. Explicación del código:](#211-explicación-del-código)
-      + [2.1.2. Búsqueda de {{ foto }}](#312-búsqueda-de-foto-)
-      + [2.1.3. Consideraciones](#313-consideraciones)
-   * [2.3. Ejemplo básico para antender el Lenguaje](#314-ejemplo-básico-para-antender-el-lenguaje)
-   * [2.4. Ejemplo de Código VBA para Llamar a `GetProcAddress` y `LoadLibrary`](#316-ejemplo-de-código-vba-para-llamar-a-getprocaddress-y-loadlibrary)
-   * [2.5. Ejemplo de Código VBA para Llamar a `GetProcAddress` y `LoadLibrary`](#317-ejemplo-de-código-vba-para-llamar-a-getprocaddress-y-loadlibrary)
-   * [2.6. Lamadas a la GDI](#25-lamadas-a-la-gdi)
-   * [2.7. Llamada a ntdll.dll](#319-llamada-a-ntdlldll)
-   * [2.8. Ejecutar JavaScript desde VBA](#3110-ejecutar-javascript-desde-vba)
-      + [2.8.1 Ejecución de PowerShell desde VBA](#3111-ejecución-de-powershell-desde-vba)
-   * [2.9. Ejecutar Batch desde VBA](#3112-ejecutar-batch-desde-vba)
-   * [2.10. Ejecutar VBScript desde VBA](#3113-ejecutar-vbscript-desde-vba)
-      + [2.10.1. Ejecutar VBScript desde VBA: Cargando .vbs](#3114-ejecutar-vbscript-desde-vba-cargando-vbs)
-      + [2.10.2 Ejecutar VBScript desde VBA: Código embebido](#3115-ejecutar-vbscript-desde-vba-código-embebido)
-   * [2.11. Inyección: VBA en Documento Word abierto](#3116-inyección-vba-en-documento-word-abierto)
-      + [2.11.1 Resumen](#3117-resumen)
-- [3. VBS / VBScript / Visual Basic Script](#4-vbs-vbscript-visual-basic-script)
-   * [3.1. Inyectando texto e imagen en un documento abierto](#48-inyectando-texto-e-imagen-en-un-documento-abierto)
-      + [3.1.1. Explicación del código](#281-explicación-del-código)
-      + [3.1.2. Consideraciones](#282-consideraciones)
-
-<!-- TOC end -->
-
-<!-- TOC --><a name="3-introducción"></a>
-
-</details>
-
 
 # 1. Introducción
 <p align="justify">
