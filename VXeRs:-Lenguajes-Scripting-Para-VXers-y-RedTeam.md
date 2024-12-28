@@ -297,7 +297,7 @@ End Sub
 
 
 <!-- TOC --><a name="3110-ejecutar-javascript-desde-vba"></a>
-### 2.1.9. Ejecutar JavaScript desde VBA
+### 2.1.10. Ejecutar JavaScript desde VBA
 Para ejecutar JavaScript desde VBA, puedes utilizar el motor de JavaScript de Internet Explorer (en versiones más antiguas de Windows) a través de CreateObject("MSHTML.HTMLDocument"). Aquí tienes un ejemplo de cómo podrías ejecutar JavaScript en un objeto de navegador:
 
 Esta técnica es más comúnmente usada cuando necesitas interactuar con un navegador web o manipular el DOM de una página.
@@ -314,7 +314,7 @@ IE.document.parentWindow.execScript "alert('Hola desde VBA!')", "JavaScript"
 
 
 <!-- TOC --><a name="3111-ejecución-de-powershell-desde-vba"></a>
-#### 2.1.10 Ejecución de PowerShell desde VBA
+### 2.1.10 Ejecución de PowerShell desde VBA
 Para ejecutar PowerShell desde VBA, puedes usar WScript.Shell para ejecutar un script de 
 PowerShell.
 
@@ -344,12 +344,12 @@ Set objShell = Nothing
 
 
 <!-- TOC --><a name="3113-ejecutar-vbscript-desde-vba"></a>
-### 2.1.12 Ejecutar VBScript desde VBA
+### 2.1.12. Ejecutar VBScript desde VBA
 VBA y VBScript son lenguajes muy similares, y puedes invocar directamente VBScript desde VBA utilizando CreateObject("WScript.Shell") para ejecutar un archivo .vbs o directamente el código VBScript
 
 
 <!-- TOC --><a name="3114-ejecutar-vbscript-desde-vba-cargando-vbs"></a>
-#### 2.1.12. Ejecutar VBScript desde VBA: Cargando .vbs
+### 2.1.13. Ejecutar VBScript desde VBA: Cargando .vbs
 Este código ejecuta un archivo .vbs desde VBA. Puedes usar esto para ejecutar scripts de VBScript almacenados en archivos .vbs. 
 
 ```vb
@@ -360,7 +360,7 @@ Set objShell = Nothing
 ```
 
 <!-- TOC --><a name="3115-ejecutar-vbscript-desde-vba-código-embebido"></a>
-### 2.1.13 Ejecutar VBScript desde VBA: Código embebido
+### 2.1.14. Ejecutar VBScript desde VBA: Código embebido
 Este código incrusta código VBScript directamente en VBA y lo ejecuta. Puedes usar esto para ejecutar scripts de VBScript sin necesidad de archivos externos. 
 
 ```vb
@@ -373,7 +373,7 @@ CreateObject("WScript.Shell").Run "wscript.exe """ & vbScript & """", 0, True
 
 
 <!-- TOC --><a name="3116-inyección-vba-en-documento-word-abierto"></a>
-### 2.1.14 Inyección: VBA en Documento Word abierto
+### 2.1.15. Inyección VBA en Documento Word abierto
 Con este código escrito en VBA inyecta texto e imágenes en un documento de Word abierto. Puedes usar este enfoque para personalizar documentos o plantillas con contenido dinámico.
 
 Este código asume que el documento de Word ya está abierto y contiene marcadores de posición como {{texto1}} y {{foto}} que se reemplazarán con texto e imágenes específicos.
@@ -414,7 +414,7 @@ End Sub
 
 
 <!-- TOC --><a name="3117-resumen"></a>
-#### 2.1.15 Resumen
+### 2.1.16. Resumen
 **JavaScript:** Puedes usar el motor de Internet Explorer para ejecutar JavaScript en VBA.
 **PowerShell:** Se ejecuta mediante WScript.Shell lanzando el comando powershell.
 **Batch:** Similar a PowerShell, pero usando el comando cmd.exe.
@@ -424,7 +424,7 @@ Estos métodos permiten la ejecución de scripts o comandos de otros lenguajes d
 
 
 <!-- TOC --><a name="4-vbs-vbscript-visual-basic-script"></a>
-## 3. VBS / VBScript / Visual Basic Script
+# 3. VBS / VBScript / Visual Basic Script
 <p align="justify">
 VBScript o Visual Basic Script. Es un lenguaje de scripting ligero, desarrollado por Microsoft. Diseñado para automatizar tareas dentro del ecosistema de Windows. Su estrecha integración con el sistema operativo y aplicaciones como Microsoft Office lo convierten en una herramienta interesante para automatización, interacción con aplicaciones y, en algunos casos, evaluaciones de seguridad y pruebas de penetración.
 
@@ -439,7 +439,7 @@ Algunos conceptos fundamentales de VBScript incluyen el uso de declaraciones exp
 
 
 <!-- TOC --><a name="48-inyectando-texto-e-imagen-en-un-documento-abierto"></a>
-### 3.1. Inyectando texto e imagen en un documento abierto
+## 3.1. Inyectando texto e imagen en un documento abierto
 <p align="justify">
 Esta técnica es una estrategia efectiva y versátil en el desarrollo de operaciones Red Team. La capacidad de inyectar contenido en un documento de Word abierto utilizando VBScript ofrece múltiples aplicaciones, desde personalizar documentos o plantillas con contenido dinámico hasta objetivos más avanzados relacionados con pruebas de seguridad y simulaciones de ataques. Al igual que con VBA, VBScript puede interactuar directamente con un objeto de Word para modificar su contenido. Este enfoque permite inyectar texto, imágenes u otros elementos dinámicos en tiempo de ejecución, proporcionando una poderosa herramienta para tareas automatizadas.
 
@@ -486,23 +486,25 @@ End Sub
 ### 3.1.1. ¿Qué del código?
 Este script en VBScript permite inyectar tanto texto como imágenes en un documento de Word abierto, utilizando el modelo de objetos COM para interactuar directamente con el archivo. Es una técnica poderosa y versátil que se puede usar en múltiples escenarios, desde automatización de tareas legítimas hasta simulaciones de seguridad en operaciones Red Team.
 
+<!-- TOC --><a name="312-Definicion-de-Variables"></a>
 ### 3.1.2. Definición de variables
 El primer paso en el script es declarar y definir las variables necesarias. La referencia al objeto del documento de Word, el rango de búsqueda para localizar las marcas de posición, los valores del texto que se desea insertar, y la ruta de la imagen que se quiere incluir en el documento. Estas variables permiten que el script sea reutilizable y flexible, adaptándose fácilmente a diferentes necesidades o plantillas.
 
+<!-- TOC --><a name="313-Inyeccion-de-Texto"></a>
 ### 3.1.3. Inyección de texto
 El script busca en el documento una cadena específica que actúa como marcador, en este caso {{texto1}}. Una vez encontrada, esta cadena es reemplazada por el texto especificado en las variables. Este enfoque es ideal para plantillas que requieren personalización dinámica, como la generación de contratos, informes o cartas. Además, permite una precisión exacta en la ubicación del contenido, lo que garantiza que el resultado final se ajuste al diseño del documento.
 
+<!-- TOC --><a name="314-Inyeccion-de-Imagen"></a>
 ### 3.1.4. Inyección de imagen
 De manera similar, el script busca una cadena que actúa como marcador para la imagen, por ejemplo {{foto}}. Una vez localizada, el script inserta la imagen especificada en la ruta proporcionada en esa posición. El script utiliza las capacidades del modelo de objetos de Word para ajustar automáticamente el tamaño y la posición de la imagen, garantizando que se integre de manera fluida en el diseño del documento. Esta funcionalidad es especialmente útil para generar documentos visualmente atractivos o para insertar logotipos, firmas digitales, gráficos u otros elementos visuales de manera automatizada.
 
-### 3.1.5. Ampliación y personalización
+<!-- TOC --><a name="315-Personalizacion-y-Mejoras"></a>
+### 3.1.5. Personalización y Mejoras
 Este enfoque puede ser extendido para manejar múltiples tipos de contenido dinámico, como tablas, gráficos o incluso vínculos a recursos externos. Además, se pueden implementar bucles para procesar varios documentos automáticamente, lo que permite trabajar con grandes volúmenes de datos o personalizar múltiples documentos en un solo proceso. Esto lo convierte en una herramienta valiosa tanto para tareas administrativas como para ejercicios de seguridad.
 
 **Usos en Red Team y Pentesting:** En el contexto de pruebas de seguridad, este tipo de scripts puede ser utilizado para generar documentos señuelo que contienen cargas útiles maliciosas o para evaluar la capacidad de los sistemas de detección en identificar modificaciones sospechosas en documentos legítimos. La integración de contenido dinámico aumenta la credibilidad de estos documentos, lo que los hace más efectivos en simulaciones de ataques de ingeniería social o pruebas de phishing.
 
-Este enfoque combina automatización y personalización, aprovechando el modelo de objetos de Word para crear documentos que satisfacen necesidades específicas, ya sea en tareas administrativas o en evaluaciones de seguridad. La facilidad con la que se puede modificar el contenido del documento mediante VBScript lo convierte en una herramienta potente y versátil, con aplicaciones prácticas en una variedad de entornos.
-
-A continuación se presentan algunos ejemplos de cómo se puede utilizar VBScript para interactuar con documentos de Word
+Este enfoque combina automatización y personalización, aprovechando el modelo de objetos de Word para crear documentos que satisfacen necesidades específicas, ya sea en tareas administrativas o en evaluaciones de seguridad. La facilidad con la que se puede modificar el contenido del documento mediante VBScript lo convierte en una herramienta potente y versátil, con aplicaciones prácticas en una variedad de entornos. A continuación vereamos algunos ejemplos de cómo se puede utilizar VBScript para interactuar con documentos de Word.
 
 
 ℹ️ **NOTA:** En el siguiente código de ejemplo, se muestra el objeto principal en el que se basará toda la inyección de contenido en un documento de Word abierto
@@ -513,7 +515,7 @@ A continuación se presentan algunos ejemplos de cómo se puede utilizar VBScrip
     CreateObject("{000209FF-0000-0000-C000-000000000046}") 'Crea una instancia de la aplicación Word.
 ```
 
-Esto mismo podría aplicarse a otros objetos de OLE, COM o la shell del sistema Windows. Lo cual es bastante interesante desde el punto de vista de un RedTeam a la hora de generar payloads. Investiga, 🛠️ y pwn3d. 
+💡**NOTA:** Esto mismo podría aplicarse a otros objetos de OLE, COM o la shell del sistema Windows. Lo cual es bastante interesante desde el punto de vista de un RedTeam a la hora de generar payloads. Investiga, 🛠️ y pwn3d. 
 
 **Otros ejemplos de Uso:**
 
@@ -574,38 +576,34 @@ Si lo que deseas es inyectar contenido de manera externa en un documento sin abr
 Este tipo de integración es bastante útil cuando trabajas con plantillas o procesos automatizados donde las partes del documento pueden cambiar dinámicamente, como en informes o generadores de documentos personalizados.
 </p>
 
-## 4. Introducción
+# 4. Introducción
 
 En este documento, exploraremos cómo utilizar VBA (Visual Basic for Applications) y VBScript para automatizar tareas y manipular documentos de Word. Estos lenguajes de scripting son herramientas poderosas para desarrolladores y profesionales de TI que buscan automatizar procesos repetitivos y mejorar la eficiencia en el manejo de documentos.
 
-### 3.1. ¿Qué es VBA?
+## 4.1. ¿Qué es VBA?
 
 VBA es un lenguaje de programación que se utiliza para automatizar tareas en aplicaciones de Microsoft Office, como Word, Excel y Access. Permite a los usuarios escribir scripts y macros para realizar tareas complejas de manera rápida y eficiente.
 
-### 3.2. ¿Qué es VBScript?
+## 4.2. ¿Qué es VBScript?
 
 VBScript es una versión ligera de Visual Basic que se utiliza principalmente para la automatización de tareas en sistemas Windows. Aunque no es tan potente como VBA, VBScript es útil para scripts más simples y para tareas de administración del sistema.
 
-### 3.3. Objetivos del documento
+## 4.3. Objetivos del documento
 
 - Aprender a utilizar VBA para manipular documentos de Word.
 - Explorar ejemplos prácticos de scripts VBA y VBScript.
 - Entender cómo ejecutar otros lenguajes de scripting desde VBA.
 - Conocer las consideraciones y mejores prácticas al trabajar con estos lenguajes.
 
-### 3.4. Estructura del documento
+## 4.4. Estructura del documento
 
 El documento está dividido en secciones que cubren diferentes aspectos del uso de VBA y VBScript. Cada sección incluye ejemplos de código y explicaciones detalladas para ayudar a los lectores a comprender y aplicar los conceptos presentados.
 
-### 3.5. Audiencia
+## 4.5. Audiencia
 La audiencia principal de este documento son los expertos en RedTeam, desarrolladores, profesionales de TI y entusiastas de la tecnología interesados en aprender a utilizar VBA y VBScript para automatizar tareas y manipular documentos de Word. No se requiere experiencia previa en programación, pero se recomienda tener conocimientos básicos de scripting y programación. 
-
-### 3.6. Requisitos previos
-Para seguir los ejemplos y tutoriales de este documento, necesitarás un entorno de desarrollo que admita VBA y VBScript, como Microsoft Office o un editor de texto compatible con scripts de Windows. También se recomienda tener acceso a un sistema Windows para ejecutar los scripts y probar su funcionalidad.
 
 
 ## 2. VBA
-
 ### 2.2. Uso de VBA cómo lenguaje script para documentos
 Vamos hacer una instrumentación común cómo la que se haría en un documento Word. Para hacer esto en VBA, puedes recorrer el contenido del documento de Word, buscando las cadenas {{ foto }} y {{ texto1 }}, y reemplazarlas por una imagen y un texto respectivamente. 
 
@@ -716,7 +714,7 @@ End Function
 ```
 
 
-### 3.1.7 Ejemplo de Código VBA para Llamar a `GetProcAddress` y `LoadLibrary`
+### 3.1.7. Ejemplo de Código VBA para Llamar a `GetProcAddress` y `LoadLibrary`
 
 Este ejemplo usa la función `GetProcAddress` para obtener la dirección de una función dentro de una DLL cargada. Usaremos la DLL `kernel32.dll` como ejemplo.
 
@@ -726,7 +724,7 @@ hModule = GetModuleHandle("kernel32.dll")
 ```
 
 
-### 2.5. Lamadas a la GDI
+### 3.1.8. Lamadas a la GDI
 
 ```vb
 Declare PtrSafe Function LoadLibrary Lib "kernel32" Alias "LoadLibraryA" (ByVal lpFileName As String) As Long
@@ -755,7 +753,7 @@ End Sub
 ```
 
 
-### 3.1.9 Llamada a ntdll.dll
+### 3.1.9. Llamada a ntdll.dll
 ```vb
 Declare PtrSafe Function LoadLibrary Lib "kernel32" Alias "LoadLibraryA" (ByVal lpFileName As String) As Long
 Declare PtrSafe Function GetProcAddress Lib "kernel32" (ByVal hModule As Long, ByVal lpProcName As String) As Long
@@ -787,7 +785,7 @@ End Sub
 ```
 
 
-### 3.1.10 Ejecutar JavaScript desde VBA
+### 3.1.10. Ejecutar JavaScript desde VBA
 Para ejecutar JavaScript desde VBA, puedes utilizar el motor de JavaScript de Internet Explorer (en versiones más antiguas de Windows) a través de CreateObject("MSHTML.HTMLDocument"). Aquí tienes un ejemplo de cómo podrías ejecutar JavaScript en un objeto de navegador:
 
 Esta técnica es más comúnmente usada cuando necesitas interactuar con un navegador web o manipular el DOM de una página.
@@ -803,7 +801,7 @@ IE.document.parentWindow.execScript "alert('Hola desde VBA!')", "JavaScript"
 ```
 
 
-#### 3.1.11 Ejecución de PowerShell desde VBA
+### 3.1.11. Ejecución de PowerShell desde VBA
 Para ejecutar PowerShell desde VBA, puedes usar WScript.Shell para ejecutar un script de 
 PowerShell.
 
@@ -818,7 +816,7 @@ Set objShell = Nothing
 ```
 
 
-### 3.1.12 Ejecutar Batch desde VBA
+### 3.1.12. Ejecutar Batch desde VBA
 También puedes ejecutar scripts de Batch desde VBA de manera similar a cómo lo harías con PowerShell, utilizando (WScript.Shell).
 
 * Aquí, el comando cmd.exe /C ejecuta un script de Batch (o simplemente un comando de consola)
@@ -832,11 +830,11 @@ Set objShell = Nothing
 ```
 
 
-### 3.1.13 Ejecutar VBScript desde VBA
+### 3.1.13. Ejecutar VBScript desde VBA
 VBA y VBScript son lenguajes muy similares, y puedes invocar directamente VBScript desde VBA utilizando CreateObject("WScript.Shell") para ejecutar un archivo .vbs o directamente el código VBScript
 
 
-#### 3.1.14. Ejecutar VBScript desde VBA: Cargando .vbs
+### 3.1.14. Ejecutar VBScript desde VBA: Cargando .vbs
 Este código ejecuta un archivo .vbs desde VBA. Puedes usar esto para ejecutar scripts de VBScript almacenados en archivos .vbs. 
 
 ```vb
@@ -846,7 +844,7 @@ objShell.Run "wscript.exe ""C:\ruta\al\script.vbs"""
 Set objShell = Nothing
 ```
 
-#### 3.1.15 Ejecutar VBScript desde VBA: Código embebido
+### 3.1.153 Ejecutar VBScript desde VBA: Código embebido
 Este código incrusta código VBScript directamente en VBA y lo ejecuta. Puedes usar esto para ejecutar scripts de VBScript sin necesidad de archivos externos. 
 
 ```vb
@@ -858,7 +856,7 @@ CreateObject("WScript.Shell").Run "wscript.exe """ & vbScript & """", 0, True
 ```
 
 
-### 3.1.16 Inyección: VBA en Documento Word abierto
+### 3.1.16. Inyección: VBA en Documento Word abierto
 Con este código escrito en VBA inyecta texto e imágenes en un documento de Word abierto. Puedes usar este enfoque para personalizar documentos o plantillas con contenido dinámico.
 
 Este código asume que el documento de Word ya está abierto y contiene marcadores de posición como {{texto1}} y {{foto}} que se reemplazarán con texto e imágenes específicos.
@@ -898,7 +896,7 @@ End Sub
 
 
 
-#### 3.1.17 Resumen
+### 3.1.17. Resumen
 **JavaScript:** Puedes usar el motor de Internet Explorer para ejecutar JavaScript en VBA.
 **PowerShell:** Se ejecuta mediante WScript.Shell lanzando el comando powershell.
 **Batch:** Similar a PowerShell, pero usando el comando cmd.exe.
@@ -907,7 +905,7 @@ End Sub
 Estos métodos permiten la ejecución de scripts o comandos de otros lenguajes desde VBA, lo cual puede ser útil para integraciones o tareas más complejas que necesiten un lenguaje adicional.
 
 
-## 4. VBS / VBScript / Visual Basic Script
+# 4. VBS / VBScript / Visual Basic Script
 <p align="justify">
 VBScript o Visual Basic Script. Es un lenguaje de scripting ligero, desarrollado por Microsoft. Diseñado para automatizar tareas dentro del ecosistema de Windows. Su estrecha integración con el sistema operativo y aplicaciones como Microsoft Office lo convierten en una herramienta interesante para automatización, interacción con aplicaciones y, en algunos casos, evaluaciones de seguridad y pruebas de penetración.
 
@@ -923,7 +921,7 @@ Algunos conceptos fundamentales de VBScript incluyen el uso de declaraciones exp
 
 
 
-### 4.8. Inyectando texto e imagen en un documento abierto
+## 4.1. Inyectando texto e imagen en un documento abierto
 <p align="justify">
 Esta técnica es una estrategia efectiva y versátil en el desarrollo de operaciones Red Team. La capacidad de inyectar contenido en un documento de Word abierto utilizando VBScript ofrece múltiples aplicaciones, desde personalizar documentos o plantillas con contenido dinámico hasta objetivos más avanzados relacionados con pruebas de seguridad y simulaciones de ataques. Al igual que con VBA, VBScript puede interactuar directamente con un objeto de Word para modificar su contenido. Este enfoque permite inyectar texto, imágenes u otros elementos dinámicos en tiempo de ejecución, proporcionando una poderosa herramienta para tareas automatizadas.
 
@@ -966,22 +964,23 @@ Sub InyectarContenidoEnWord()
 End Sub
 ```
 
-#### 2.8.1. Explicación del código
+## 4.2. Explicación del código
 Este script en VBScript permite inyectar tanto texto como imágenes en un documento de Word abierto, utilizando el modelo de objetos COM para interactuar directamente con el archivo. Es una técnica poderosa y versátil que se puede usar en múltiples escenarios, desde automatización de tareas legítimas hasta simulaciones de seguridad en operaciones Red Team.
 
-Definición de variables:
+### 4.2.1. Definición de variables
 El primer paso en el script es declarar y definir las variables necesarias. Estas incluyen la referencia al objeto del documento de Word, el rango de búsqueda para localizar las marcas de posición, los valores del texto que se desea insertar, y la ruta de la imagen que se quiere incluir en el documento. Estas variables permiten que el script sea reutilizable y flexible, adaptándose fácilmente a diferentes necesidades o plantillas.
 
-Inyección de texto:
+### 4.2.2. Inyección de texto
 El script busca en el documento una cadena específica que actúa como marcador, en este caso {{texto1}}. Una vez encontrada, esta cadena es reemplazada por el texto especificado en las variables. Este enfoque es ideal para plantillas que requieren personalización dinámica, como la generación de contratos, informes o cartas. Además, permite una precisión exacta en la ubicación del contenido, lo que garantiza que el resultado final se ajuste al diseño del documento.
 
-Inyección de imagen:
+### 4.2.3. Inyección de imagen
 De manera similar, el script busca una cadena que actúa como marcador para la imagen, por ejemplo {{foto}}. Una vez localizada, el script inserta la imagen especificada en la ruta proporcionada en esa posición. El script utiliza las capacidades del modelo de objetos de Word para ajustar automáticamente el tamaño y la posición de la imagen, garantizando que se integre de manera fluida en el diseño del documento. Esta funcionalidad es especialmente útil para generar documentos visualmente atractivos o para insertar logotipos, firmas digitales, gráficos u otros elementos visuales de manera automatizada.
 
-Ampliación y personalización:
-Este enfoque puede ser extendido para manejar múltiples tipos de contenido dinámico, como tablas, gráficos o incluso vínculos a recursos externos. Además, se pueden implementar bucles para procesar varios documentos automáticamente, lo que permite trabajar con grandes volúmenes de datos o personalizar múltiples documentos en un solo proceso. Esto lo convierte en una herramienta valiosa tanto para tareas administrativas como para ejercicios de seguridad.
+### 4.2.4. Ampliación y personalización
+Este enfoque puede ser extendido para manejar múltiples tipos de contenido dinámico, como tablas, gráficos o incluso vínculos a recursos externos. Además, se pueden implementar bucles para procesar varios documentos automáticamente, lo que permite trabajar con grandes volúmenes de datos o personalizar múltiples documentos en un solo proceso. Esto lo convierte en una herramienta valiosa tanto para tareas administrativas como para ejercicios de seguridad. También puedes hacer cosas cómo inyección de shellcodes, fuzzing y otras curiosas carácteristicas y posibilidadades de este lenguaje.
 
-**Usos en Red Team y Pentesting:** En el contexto de pruebas de seguridad, este tipo de scripts puede ser utilizado para generar documentos señuelo que contienen cargas útiles maliciosas o para evaluar la capacidad de los sistemas de detección en identificar modificaciones sospechosas en documentos legítimos. La integración de contenido dinámico aumenta la credibilidad de estos documentos, lo que los hace más efectivos en simulaciones de ataques de ingeniería social o pruebas de phishing.
+### 4.5. Usos en Red Team y Pentesting
+En el contexto de pruebas de seguridad, este tipo de scripts puede ser utilizado para generar documentos señuelo que contienen cargas útiles maliciosas o para evaluar la capacidad de los sistemas de detección en identificar modificaciones sospechosas en documentos legítimos. La integración de contenido dinámico aumenta la credibilidad de estos documentos, lo que los hace más efectivos en simulaciones de ataques de ingeniería social o pruebas de phishing.
 
 Este enfoque combina automatización y personalización, aprovechando el modelo de objetos de Word para crear documentos que satisfacen necesidades específicas, ya sea en tareas administrativas o en evaluaciones de seguridad. La facilidad con la que se puede modificar el contenido del documento mediante VBScript lo convierte en una herramienta potente y versátil, con aplicaciones prácticas en una variedad de entornos.
 
@@ -1004,7 +1003,7 @@ En el siguiente código se muestra el ejemplo princiapl en el qeu se basará tod
     doc.Content.InsertAfter "Hello kitty!! al final del documento."
 ```
 
-#### 2.8.2. Consideraciones
+### 2.8.2. Consideraciones
 <p align="justify">
 Ambos métodos requieren que el archivo de Word esté abierto previamente o se abra desde el script.
 
