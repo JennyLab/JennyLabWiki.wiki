@@ -475,44 +475,6 @@ Este enfoque combina automatización y personalización, aprovechando el modelo 
     CreateObject("{000209FF-0000-0000-C000-000000000046}") 'Crea una instancia de la aplicación Word.
 ```
 
-💡**NOTA:** Esto mismo podría aplicarse a otros objetos de OLE, COM o la shell del sistema Windows. Lo cual es bastante interesante desde el punto de vista de un RedTeam a la hora de generar payloads. Investiga, 🛠️ y pwn3d. 
-
-**Otros ejemplos de Uso:**
-
-```vb
-CreateObject("Excel.Application") 'Crea una instancia de la aplicación Excel en el entorno de VBScript.
-CreateObject("PowerPoint.Application") 'Crea una instancia de la aplicación PowerPoint en el entorno de VBScript.
-CreateObject("Outlook.Application") 'Crea una instancia de la aplicación Outlook en el entorno de VBScript.
-CreateObject("Scripting.FileSystemObject") 'Crea una instancia del sistema de archivos para manipulación de archivos.
-CreateObject("WScript.Shell") 'Crea una instancia del entorno de Shell de Windows.
-CreateObject("InternetExplorer.Application") 'Crea una instancia del navegador Internet Explorer.
-CreateObject("ADODB.Connection") 'Crea una instancia para gestionar conexiones a bases de datos.
-CreateObject("MSXML2.XMLHTTP") 'Crea una instancia para realizar solicitudes HTTP.
-CreateObject("SAPI.SpVoice") 'Crea una instancia del sistema de síntesis de voz de Windows.
-CreateObject("Shell.Application") 'Crea una instancia para acceder a operaciones avanzadas del sistema de archivos.
-```
-
-**Más ejemplos de uso:**
-
-💡**NOTA:** Creo que es importante decir que estas llamadas puedes hacerlas con PowerShell. Incluso interacturar para trabajar con VBScript o VBA y PowerShell o .NET. 
-
-ℹ️ **NOTA:** Por ahora no se ha agregado el documento "Lenguaje PowerShell para VXerS o RedTeam". En el caso de finalmente no ser añadido, Está información será parte de este documento.
-
-```vb
-CreateObject("{000209FF-0000-0000-C000-000000000046}") 'Crea una instancia de la aplicación Word.
-CreateObject("{00024500-0000-0000-C000-000000000046}") 'Crea una instancia de la aplicación Excel.
-CreateObject("{91493441-5A91-11CF-8700-00AA0060263B}") 'Crea una instancia de la aplicación PowerPoint.
-CreateObject("{0006F03A-0000-0000-C000-000000000046}") 'Crea una instancia de la aplicación Outlook.
-CreateObject("{0D43FE01-F093-11CF-8940-00A0C9054228}") 'Crea una instancia del sistema de archivos (FileSystemObject).
-CreateObject("{72C24DD5-D70A-438B-8A42-98424B88AFB8}") 'Crea una instancia del entorno de Shell de Windows.
-CreateObject("{0002DF01-0000-0000-C000-000000000046}") 'Crea una instancia del navegador Internet Explorer.
-CreateObject("{00000514-0000-0010-8000-00AA006D2EA4}") 'Crea una instancia de conexión a bases de datos (ADODB.Connection).
-CreateObject("{F5078F32-C551-11D3-89B9-0000F81FE221}") 'Crea una instancia para realizar solicitudes HTTP (MSXML2.XMLHTTP).
-CreateObject("{96749377-3391-11D2-9EE3-00C04F797396}") 'Crea una instancia del sistema de síntesis de voz (SAPI.SpVoice).
-CreateObject("{13709620-C279-11CE-A49E-444553540000}") 'Crea una instancia para operaciones avanzadas del sistema de archivos (Shell.Application).
-```
-
-
 
 * **Abrir el documento:** El documento de Word se abre con Documents.Open y se asigna a una variable para su manipulación.
 ```vb
@@ -539,23 +501,39 @@ Este tipo de integración es bastante útil cuando trabajas con plantillas o pro
 ## 3.2. Usos en Red Team y Pentesting
 En el contexto de pruebas de seguridad, este tipo de scripts puede ser utilizado para generar documentos señuelo que contienen cargas útiles maliciosas o para evaluar la capacidad de los sistemas de detección en identificar modificaciones sospechosas en documentos legítimos. La integración de contenido dinámico aumenta la credibilidad de estos documentos, lo que los hace más efectivos en simulaciones de ataques de ingeniería social o pruebas de phishing.
 
-Este enfoque combina automatización y personalización, aprovechando el modelo de objetos de Word para crear documentos que satisfacen necesidades específicas, ya sea en tareas administrativas o en evaluaciones de seguridad. La facilidad con la que se puede modificar el contenido del documento mediante VBScript lo convierte en una herramienta potente y versátil, con aplicaciones prácticas en una variedad de entornos.
+Este enfoque combina automatización y personalización, aprovechando el modelo de objetos de Word para crear documentos que satisfacen necesidades específicas, ya sea en tareas administrativas o en evaluaciones de seguridad. La facilidad con la que se puede modificar el contenido del documento mediante VBScript lo convierte en una herramienta potente y versátil, con aplicaciones prácticas en una variedad de entornos. A continuación se presentan algunos ejemplos de cómo se puede utilizar VBScript para interactuar con documentos de Word. Cómo por ejemplo, en el siguiente código se muestra el ejemplo princiapl en el qeu se basará toda la inyección de contenido en un documento de Word abierto.
 
-A continuación se presentan algunos ejemplos de cómo se puede utilizar VBScript para interactuar con documentos de Word
+💡**NOTA:** Esto mismo podría aplicarse a otros objetos de OLE, COM o la shell del sistema Windows. Lo cual es bastante interesante desde el punto de vista de un RedTeam a la hora de generar payloads. Investiga, 🛠️ y pwn3d. 
 
-En el siguiente código se muestra el ejemplo princiapl en el qeu se basará toda la inyeciión de contenido en un documento de Word abierto.
-
+**Código:**
 ```vb
-    CreateObject("Word.Application") 'Crea una instancia de la aplicación Word en el entorno de VBScript.
+CreateObject("Excel.Application") 'Crea una instancia de la aplicación Excel en el entorno de VBScript.
+CreateObject("PowerPoint.Application") 'Crea una instancia de la aplicación PowerPoint en el entorno de VBScript.
+CreateObject("Outlook.Application") 'Crea una instancia de la aplicación Outlook en el entorno de VBScript.
+CreateObject("Scripting.FileSystemObject") 'Crea una instancia del sistema de archivos para manipulación de archivos.
+CreateObject("WScript.Shell") 'Crea una instancia del entorno de Shell de Windows.
+CreateObject("InternetExplorer.Application") 'Crea una instancia del navegador Internet Explorer.
+CreateObject("ADODB.Connection") 'Crea una instancia para gestionar conexiones a bases de datos.
+CreateObject("MSXML2.XMLHTTP") 'Crea una instancia para realizar solicitudes HTTP.
+CreateObject("SAPI.SpVoice") 'Crea una instancia del sistema de síntesis de voz de Windows.
+CreateObject("Shell.Application") 'Crea una instancia para acceder a operaciones avanzadas del sistema de archivos.
 ```
 
-* **Abrir el documento:** El documento de Word se abre con Documents.Open y se asigna a una variable para su manipulación.
-```vb
-    Set doc = objWord.Documents.Open("C:\ruta\al\documento.docx")
-```
 
-* **Buscar y reemplazar:** Similar al ejemplo de VBA, se usa el objeto Find para buscar marcas específicas en el documento y luego insertar texto o imágenes.
-* **Insertar texto:** Se utiliza el método InsertAfter para agregar texto al final del documento.
+💡**NOTA:** Creo que es importante decir que estas llamadas puedes hacerlas con PowerShell. Incluso interacturar para trabajar con VBScript o VBA y PowerShell o .NET. 
+
+ℹ️ **NOTA:** Por ahora no se ha agregado el documento "Lenguaje PowerShell para VXerS o RedTeam". En el caso de finalmente no ser añadido, Está información será parte de este documento.
+
 ```vb
-    doc.Content.InsertAfter "Hello kitty!! al final del documento."
+CreateObject("{000209FF-0000-0000-C000-000000000046}") 'Crea una instancia de la aplicación Word.
+CreateObject("{00024500-0000-0000-C000-000000000046}") 'Crea una instancia de la aplicación Excel.
+CreateObject("{91493441-5A91-11CF-8700-00AA0060263B}") 'Crea una instancia de la aplicación PowerPoint.
+CreateObject("{0006F03A-0000-0000-C000-000000000046}") 'Crea una instancia de la aplicación Outlook.
+CreateObject("{0D43FE01-F093-11CF-8940-00A0C9054228}") 'Crea una instancia del sistema de archivos (FileSystemObject).
+CreateObject("{72C24DD5-D70A-438B-8A42-98424B88AFB8}") 'Crea una instancia del entorno de Shell de Windows.
+CreateObject("{0002DF01-0000-0000-C000-000000000046}") 'Crea una instancia del navegador Internet Explorer.
+CreateObject("{00000514-0000-0010-8000-00AA006D2EA4}") 'Crea una instancia de conexión a bases de datos (ADODB.Connection).
+CreateObject("{F5078F32-C551-11D3-89B9-0000F81FE221}") 'Crea una instancia para realizar solicitudes HTTP (MSXML2.XMLHTTP).
+CreateObject("{96749377-3391-11D2-9EE3-00C04F797396}") 'Crea una instancia del sistema de síntesis de voz (SAPI.SpVoice).
+CreateObject("{13709620-C279-11CE-A49E-444553540000}") 'Crea una instancia para operaciones avanzadas del sistema de archivos (Shell.Application).
 ```
